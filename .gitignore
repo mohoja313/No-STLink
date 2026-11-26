@@ -1,0 +1,12 @@
+# Object and build outputs
+*.o
+*.elf
+*.map
+*.hex
+build/
+.DS_Store
+*~
+
+# Ignore compiled application binaries, but keep bootloader binaries
+*.bin
+!binaries/*.bin
